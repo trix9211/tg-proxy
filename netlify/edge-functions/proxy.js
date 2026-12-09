@@ -1,6 +1,6 @@
 export default async (request) => {
   const url = new URL(request.url);
-  const target = `https://telegram.org${url.pathname}${url.search}`;
+  const target = `https://api.telegram.org${url.pathname}${url.search}`;
   const headers = new Headers(request.headers);
   headers.delete("host");
   headers.delete("content-length");
