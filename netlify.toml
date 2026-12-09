@@ -1,0 +1,4 @@
+[[redirects]]
+  from = "/*"
+  to = "https://telegram.org"
+  status = 200
