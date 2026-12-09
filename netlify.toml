@@ -1,4 +1,5 @@
 [[redirects]]
-  from = "/*"
+  from = "/bot*"
   to = "https://telegram.org"
   status = 200
+  force = true
